@@ -1,3 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 80" fill="#C9A96E">
-  <text x="200" y="55" font-family="'Times New Roman', 'Playfair Display', serif" font-size="48" font-weight="bold" text-anchor="middle" letter-spacing="8">DAVID BECKHAM</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80">
+  <rect width="280" height="80" fill="none"/>
+  <text x="140" y="34" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="300" text-anchor="middle" letter-spacing="4" fill="#C9A96E">DAVID BECKHAM</text>
+  <line x1="60" y1="44" x2="220" y2="44" stroke="#C9A96E" stroke-width="0.8"/>
+  <text x="140" y="60" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9" font-weight="600" text-anchor="middle" letter-spacing="6" fill="#C9A96E">EYEWEAR</text>
 </svg>

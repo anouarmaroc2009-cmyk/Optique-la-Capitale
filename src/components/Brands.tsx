@@ -62,19 +62,19 @@ export default function Brands() {
             <motion.div
               key={brand.name}
               variants={itemVariants}
-              className="group relative glass-light rounded-sm p-8 md:p-10 text-center hover:bg-gold-400/5 transition-all duration-500 cursor-default"
+              className="group relative glass-light border border-ivory/5 hover:border-gold-400/20 rounded-sm p-6 md:p-8 text-center transition-all duration-500 cursor-default"
             >
-              <div className="absolute inset-0 rounded-sm bg-gradient-to-b from-gold-400/0 via-gold-400/0 to-gold-400/0 group-hover:via-gold-400/5 group-hover:to-gold-400/10 transition-all duration-500" />
-              <div className="relative z-10 h-16 flex items-center justify-center px-4">
+              <div className="absolute inset-0 rounded-sm bg-gradient-to-b from-gold-400/0 via-gold-400/0 to-gold-400/0 group-hover:via-gold-400/[0.03] group-hover:to-gold-400/[0.06] transition-all duration-500" />
+              <div className="relative z-10 h-20 flex items-center justify-center overflow-hidden">
                 <Image
                   src={brand.logo}
                   alt={brand.name}
                   width={200}
-                  height={60}
-                  className="max-h-14 w-auto opacity-40 group-hover:opacity-100 grayscale group-hover:grayscale-0 transition-all duration-500"
+                  height={57}
+                  className="h-14 w-auto max-w-full object-contain opacity-40 group-hover:opacity-100 grayscale group-hover:grayscale-0 transition-all duration-500"
                 />
               </div>
-              <p className="text-ivory/40 text-xs md:text-sm mt-2 tracking-wide uppercase relative z-10">
+              <p className="text-ivory/30 text-xs md:text-sm mt-3 tracking-[0.15em] uppercase relative z-10">
                 {brand.tag}
               </p>
             </motion.div>
