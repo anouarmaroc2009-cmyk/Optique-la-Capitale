@@ -1,14 +1,15 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 
 const brands = [
-  { name: "Dior", tag: "L'élégance française" },
-  { name: "Tom Ford", tag: "Le luxe contemporain" },
-  { name: "Ray-Ban", tag: "L'icône intemporelle" },
-  { name: "Jimmy Choo", tag: "Le glamour moderne" },
-  { name: "David Beckham", tag: "Le style britannique" },
-  { name: "Silhouette", tag: "La légèreté autrichienne" },
+  { name: "Dior", logo: "/logos/dior.svg", tag: "L'élégance française" },
+  { name: "Tom Ford", logo: "/logos/tom-ford.svg", tag: "Le luxe contemporain" },
+  { name: "Ray-Ban", logo: "/logos/ray-ban.svg", tag: "L'icône intemporelle" },
+  { name: "Jimmy Choo", logo: "/logos/jimmy-choo.svg", tag: "Le glamour moderne" },
+  { name: "David Beckham", logo: "/logos/david-beckham.svg", tag: "Le style britannique" },
+  { name: "Silhouette", logo: "/logos/silhouette.svg", tag: "La légèreté autrichienne" },
 ];
 
 const containerVariants = {
@@ -64,9 +65,15 @@ export default function Brands() {
               className="group relative glass-light rounded-sm p-8 md:p-10 text-center hover:bg-gold-400/5 transition-all duration-500 cursor-default"
             >
               <div className="absolute inset-0 rounded-sm bg-gradient-to-b from-gold-400/0 via-gold-400/0 to-gold-400/0 group-hover:via-gold-400/5 group-hover:to-gold-400/10 transition-all duration-500" />
-              <h3 className="font-display text-xl md:text-2xl text-ivory group-hover:text-gold-400 transition-colors duration-500 relative z-10">
-                {brand.name}
-              </h3>
+              <div className="relative z-10 h-16 flex items-center justify-center px-4">
+                <Image
+                  src={brand.logo}
+                  alt={brand.name}
+                  width={200}
+                  height={60}
+                  className="max-h-14 w-auto opacity-40 group-hover:opacity-100 grayscale group-hover:grayscale-0 transition-all duration-500"
+                />
+              </div>
               <p className="text-ivory/40 text-xs md:text-sm mt-2 tracking-wide uppercase relative z-10">
                 {brand.tag}
               </p>
