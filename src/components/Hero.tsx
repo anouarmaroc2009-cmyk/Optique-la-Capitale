@@ -16,7 +16,7 @@ export default function Hero() {
         loop
         muted
         playsInline
-        className="absolute inset-0 w-full h-full object-cover"
+        className="absolute inset-0 w-full h-full object-cover max-md:object-contain"
         poster="/images/hero-poster.jpg"
       >
         <source
