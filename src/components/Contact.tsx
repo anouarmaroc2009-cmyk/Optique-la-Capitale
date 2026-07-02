@@ -2,13 +2,6 @@
 
 import { motion } from "framer-motion";
 
-const details = [
-  { label: "Adresse", value: "Rabat, Maroc" },
-  { label: "Téléphone", value: "+212 XXX XXX XXX" },
-  { label: "Email", value: "contact@optiquelacapitale.ma" },
-  { label: "Horaires", value: "Lun-Sam : 9h00 – 19h00" },
-];
-
 export default function Contact() {
   return (
     <section id="contact" className="relative py-28 md:py-36 px-6">
@@ -40,16 +33,37 @@ export default function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.6 }}
-            className="space-y-6"
           >
-            {details.map((item) => (
-              <div key={item.label} className="glass-light rounded-sm p-5">
-                <p className="text-gold-400 text-xs uppercase tracking-widest mb-1">
-                  {item.label}
-                </p>
-                <p className="text-ivory/80 font-medium">{item.value}</p>
+            <div className="h-[300px] md:h-[350px] glass-light rounded-sm overflow-hidden mb-4">
+              <iframe
+                src="https://www.google.com/maps?q=34.0171846,-6.8287144&z=17&output=embed"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Optique La Capitale - Rabat"
+              />
+            </div>
+            <div className="grid grid-cols-2 gap-3">
+              <div className="glass-light rounded-sm p-3 text-center">
+                <p className="text-gold-400 text-[10px] uppercase tracking-widest mb-1">Adresse</p>
+                <p className="text-ivory/70 text-xs">Rabat, Maroc</p>
               </div>
-            ))}
+              <div className="glass-light rounded-sm p-3 text-center">
+                <p className="text-gold-400 text-[10px] uppercase tracking-widest mb-1">Téléphone</p>
+                <p className="text-ivory/70 text-xs">+212 XXX XXX XXX</p>
+              </div>
+              <div className="glass-light rounded-sm p-3 text-center">
+                <p className="text-gold-400 text-[10px] uppercase tracking-widest mb-1">Email</p>
+                <p className="text-ivory/70 text-xs">contact@optiquelacapitale.ma</p>
+              </div>
+              <div className="glass-light rounded-sm p-3 text-center">
+                <p className="text-gold-400 text-[10px] uppercase tracking-widest mb-1">Horaires</p>
+                <p className="text-ivory/70 text-xs">Lun-Sam 9h–19h</p>
+              </div>
+            </div>
           </motion.div>
 
           <motion.div
